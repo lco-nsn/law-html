@@ -2,7 +2,7 @@
   "meta": {
     "build": {
       "build-date": "2026-11-26",
-      "codified-date": "2022-05-23",
+      "codified-date": "2022-06-01",
       "platform": {
         "reproducible": "true",
         "version": "2.23.6"
@@ -14,7 +14,7 @@
           "name": "lco-nsn/law-xml"
         },
         {
-          "commit": "522b64ca03d5ab329adf828fce0f0ff1fa01ede7",
+          "commit": "9442ef7622ca6f1c5800e309fff7ffafc481a49a",
           "name": "lco-nsn/law-xml-codified"
         }
       ],
